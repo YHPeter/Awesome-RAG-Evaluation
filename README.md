@@ -65,6 +65,10 @@ Retrieval-Augmented Generation (RAG) has recently gained traction in natural lan
 | Benchmark | SCARF | https://github.com/Eustema-S-p-A/SCARF | https://arxiv.org/pdf/2504.07803 |
 | Benchmark | CoFaithfulQA | https://huggingface.co/datasets/chengpingan/CoFaithfulQA | https://openreview.net/forum?id=CyUq9D99vE |
 | Benchmark | Biomedical Search Benchmark | https://www.arca.inc/blog/biomedical-search-benchmark | - |
+| Benchmark | KB Arena | https://github.com/xmpuspus/kb-arena | https://doi.org/10.5281/zenodo.20319678 |
+| Benchmark | CoFaithfulQA | https://huggingface.co/datasets/chengpingan/CoFaithfulQA | https://proceedings.neurips.cc/paper_files/paper/2025/hash/90d1e515d74686ad148b469a3cecbbaa-Abstract-Conference.html |
+| Benchmark | OverSearchQA | https://github.com/apple/ml-over-searching | https://aclanthology.org/2026.eacl-long.361/ |
+| Benchmark | TalkingDB Telecom Acronyms | https://github.com/TalkingDB/talkingdb-benchmarks/tree/main/telecom-acronyms | - |
 <!-- | Research | FiD-Light | - | https://doi.org/10.1145/3539618.3591687 | -->
 <!-- | Research | Diversity Reranker | https://towardsdatascience.com/enhancing-rag-pipelines-in-haystack-45f14e2bc9f5 | - | -->
 <!-- | Benchmark | NoMIRACL | https://github.com/project-miracl/nomiracl  | https://arxiv.org/abs/2312.11361 | -->
@@ -115,3 +119,4 @@ We welcome contributions to this repository, including new benchmarks, datasets,
 - 2024-07-03: Update Arxiv version to v2.
 - 2024-07-16: Add multiple new benchmarks and research papers to the reference table. Update existing paper links.
 - 2025-04-21: Add new benchmarks for RAG system.
+- 2026-05-24: Add KB Arena benchmark (compares 9 retrieval architectures with statistical IR metrics).
