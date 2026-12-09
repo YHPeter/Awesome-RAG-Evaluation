@@ -35,6 +35,7 @@ Retrieval-Augmented Generation (RAG) has recently gained traction in natural lan
 | Tool | Databricks Eval | https://www.databricks.com/blog/LLM-auto-eval-best-practices-RAG | - |
 | Tool | RAG Playground | - | https://arxiv.org/abs/2412.12322 |
 | Tool | RAG-LCC | https://github.com/HarinezumIgel/RAG-LCC | - |
+| Tool | SePer | https://github.com/sepermetric/seper | https://proceedings.iclr.cc/paper_files/paper/2025/hash/c44c4afd77d5ee760e7f4bed0c50f878-Abstract-Conference.html |
 | Benchmark | RAGAs | https://github.com/explodinggradients/ragas | https://aclanthology.org/2024.eacl-demo.16 |
 | Benchmark | RECALL | - | https://arxiv.org/abs/2311.08147 |
 | Benchmark | ARES | https://github.com/stanford-futuredata/ARES | https://aclanthology.org/2024.naacl-long.20 |
@@ -69,6 +70,7 @@ Retrieval-Augmented Generation (RAG) has recently gained traction in natural lan
 | Benchmark | CoFaithfulQA | https://huggingface.co/datasets/chengpingan/CoFaithfulQA | https://proceedings.neurips.cc/paper_files/paper/2025/hash/90d1e515d74686ad148b469a3cecbbaa-Abstract-Conference.html |
 | Benchmark | OverSearchQA | https://github.com/apple/ml-over-searching | https://aclanthology.org/2026.eacl-long.361/ |
 | Benchmark | TalkingDB Telecom Acronyms | https://github.com/TalkingDB/talkingdb-benchmarks/tree/main/telecom-acronyms | - |
+| Benchmark | ScIRGen | https://github.com/ScIRGen/ScIRGen | https://dl.acm.org/doi/10.1145/3711896.3737432 |
 <!-- | Research | FiD-Light | - | https://doi.org/10.1145/3539618.3591687 | -->
 <!-- | Research | Diversity Reranker | https://towardsdatascience.com/enhancing-rag-pipelines-in-haystack-45f14e2bc9f5 | - | -->
 <!-- | Benchmark | NoMIRACL | https://github.com/project-miracl/nomiracl  | https://arxiv.org/abs/2312.11361 | -->
