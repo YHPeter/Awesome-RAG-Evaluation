@@ -35,6 +35,7 @@ Retrieval-Augmented Generation (RAG) has recently gained traction in natural lan
 | Tool | Databricks Eval | https://www.databricks.com/blog/LLM-auto-eval-best-practices-RAG | - |
 | Tool | RAG Playground | - | https://arxiv.org/abs/2412.12322 |
 | Tool | RAG-LCC | https://github.com/HarinezumIgel/RAG-LCC | - |
+| Tool | RAG Release Verification | https://apify.com/dataengine/rag-release-verification | - |
 | Benchmark | RAGAs | https://github.com/explodinggradients/ragas | https://aclanthology.org/2024.eacl-demo.16 |
 | Benchmark | RECALL | - | https://arxiv.org/abs/2311.08147 |
 | Benchmark | ARES | https://github.com/stanford-futuredata/ARES | https://aclanthology.org/2024.naacl-long.20 |
