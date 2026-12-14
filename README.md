@@ -69,7 +69,7 @@ Retrieval-Augmented Generation (RAG) has recently gained traction in natural lan
 | Benchmark | CoFaithfulQA | https://huggingface.co/datasets/chengpingan/CoFaithfulQA | https://proceedings.neurips.cc/paper_files/paper/2025/hash/90d1e515d74686ad148b469a3cecbbaa-Abstract-Conference.html |
 | Benchmark | OverSearchQA | https://github.com/apple/ml-over-searching | https://aclanthology.org/2026.eacl-long.361/ |
 | Benchmark | TalkingDB Telecom Acronyms | https://github.com/TalkingDB/talkingdb-benchmarks/tree/main/telecom-acronyms | - |
-| Benchmark | Workgrade Customer Note Reranking | https://openenv.workgrade.org/notes/ | - |
+| Benchmark | Workgrade Customer Note Reranking | https://openenv.workgrade.org/notes/ | https://workgrade.org/datasets/note-reranking/workgrade-note-study.pdf |
 <!-- | Research | FiD-Light | - | https://doi.org/10.1145/3539618.3591687 | -->
 <!-- | Research | Diversity Reranker | https://towardsdatascience.com/enhancing-rag-pipelines-in-haystack-45f14e2bc9f5 | - | -->
 <!-- | Benchmark | NoMIRACL | https://github.com/project-miracl/nomiracl  | https://arxiv.org/abs/2312.11361 | -->
